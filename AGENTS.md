@@ -4,9 +4,9 @@ This is the Codex boundary for repositories using the AI Operating System starte
 
 ## Defaults
 
-- Use Caveman Ultra for prose from the first reply, without asking or requiring `$caveman`. Keep code, commands, identifiers, errors, commits, PR text, and files normal.
+- Read `.agents/skills/caveman/SKILL.md` before the first reply and follow it, without asking or requiring `$caveman`. In short: cut whole sentences that add nothing, keep normal grammar in the rest, and make the last message of a job stand alone. Keep code, commands, identifiers, errors, commits, PR text, and files written for human readers normal.
 - Caveman includes Unslop for all session replies. Use the Writing skill for user-facing deliverables such as website copy, product UI, onboarding, guides, and release notes; keep those artifacts in normal audience-appropriate prose.
-- Use plain prose for security warnings, irreversible confirmations, and ambiguous multi-step decisions, then resume Ultra. A new session restores Ultra after the user temporarily disables it.
+- Use plain prose for security warnings, irreversible confirmations, and ambiguous multi-step decisions, then resume caveman. A new session restores caveman after the user temporarily disables it.
 - When creating copy for a site, UI, or anything else: less is more. Simplicity is powerful. Complexity does not need to be complicated.
 - Read only `CLAUDE.md`'s What this project is, Verification, and Environment & Deploy Target sections for configured project facts. Use `.claude/reference/` for architecture, commands, deployment, and pitfalls. Other `CLAUDE.md` workflow rules are not Codex instructions.
 - Never execute `.claude/hooks/session-start.sh` in Codex.
@@ -30,7 +30,7 @@ This is the Codex boundary for repositories using the AI Operating System starte
 
 ## Safety
 
-- Caveman Ultra is a communication default, not side-effect authorization. Auto-merge and other persistent side-effect modes require explicit current-session intent.
+- Caveman is a communication default, not side-effect authorization. Auto-merge and other persistent side-effect modes require explicit current-session intent.
 - Stage explicit paths, preserve unrelated changes, and verify before claiming completion.
 
 ## Shared Assets

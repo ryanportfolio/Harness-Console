@@ -15,9 +15,9 @@ Won't compromise on:
 - Never overwrite user work without a preview: dirty clones are refused, and an edited skill or changed DSH copy is replaced only after the user sees it and ticks it.
 - Verify UI changes in a real headed browser, not just `node --test`.
 
-## Default prose mode: caveman ultra
+## Default prose mode: caveman
 
-Invoke the `caveman` skill at **ultra** at session start. Applies to all prose replies, this and every future session.
+Session replies use the `caveman` style. If its rules are not already in your context as the output style, invoke the `caveman` skill before your first reply. Applies to every session.
 
 - Code, commits, PRs, file contents, symbols, API names, error strings stay normal, never abbreviated.
 - Honor the skill's auto-clarity carve-outs: security warnings, irreversible-action confirmations, ambiguous multi-step sequences → plain prose, then resume.
